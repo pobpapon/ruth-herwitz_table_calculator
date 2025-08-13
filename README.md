@@ -1,0 +1,2 @@
+# ruth-herwitz_table_calculator
+ruth_herwitz_table generator
